@@ -1,5 +1,5 @@
 # Music
 
- - [ALQUIMIA_×_MONARCA](./ALQUIMIA × MONARCA)
- - [Internal_Scars](./Internal Scars)
+ - [ALQUIMIA × MONARCA](./ALQUIMIA × MONARCA)
+ - [Internal Scars](./Internal Scars)
  - [Farewell](./Farewell)
