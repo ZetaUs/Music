@@ -12,8 +12,8 @@ btnInternal.addEventListener('click', () => {
     window.location.href = safeUrl;
 });
 
-const btnInternal = document.querySelectorAll('.config-btn')[2];
-btnInternal.addEventListener('click', () => {
+const btnFarewell = document.querySelectorAll('.config-btn')[2];
+btnFarewell.addEventListener('click', () => {
     const targetPath = './Farewell/index.html';
     const safeUrl = encodeURI(targetPath);
     window.location.href = safeUrl;
